@@ -64,6 +64,9 @@ Systems that abstract memory into graph, tree, or entity-relation structures wit
 1. **Zep: A Temporal Knowledge Graph Architecture for Agent Memory**
    Preston Rasmussen, Pavlo Paliychuk, Travis Beauvais, et al. *arXiv 2025*. [[Paper](https://arxiv.org/abs/2501.13956)] [[Github](https://github.com/getzep/zep)]
 
+1. **TSM: Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents**
+   Miao Su, Yucan Guo, Zhongni Hou, Long Bai, Zixuan Li, Yufei Zhang, Guojun Yin, Wei Lin, Xiaolong Jin, Jiafeng Guo, Xueqi Cheng. *ACL Findings 2026*. [[Paper](https://arxiv.org/abs/2601.07468)]
+
 1. **Cognee: Optimizing the Interface Between Knowledge Graphs and LLMs for Complex Reasoning**
    Vasilije Markovic, Lazar Obradovic, Laszlo Hajdu, Jovan Pavlovic. *arXiv 2025*. [[Paper](https://arxiv.org/abs/2505.24478)] [[Github](https://github.com/topoteretes/cognee)]
 
@@ -193,11 +196,11 @@ Benchmarks primarily measuring whether relevant facts, evidence, memories, or lo
 Benchmarks primarily stressing conflict resolution, temporal updates, failure recovery, catastrophic forgetting, or long-horizon stability.
 
 1. **StreamBench: Towards Benchmarking Continuous Improvement of Language Agents**  
-   Cheng-Kuang Wu, Zhi Rui Tam, Chieh-Yen Lin, et al. *NeurIPS 2024.* [[Paper](https://arxiv.org/abs/2406.08747)] [[Dataset](https://github.com/stream-bench/stream-bench)] [[Project](https://stream-bench.github.io/)] ![](https://img.shields.io/badge/-9.7K_instances-lightgrey) ![](https://img.shields.io/badge/-streaming_learning-orange) ![](https://img.shields.io/badge/-conflict_resolution-yellowgreen) ![](https://img.shields.io/badge/-online_feedback-green)
+   Cheng-Kuang Wu, Zhi Rui Tam, Chieh-Yen Lin, et al. *NeurIPS 2024.* [[Paper](https://arxiv.org/abs/2406.08747)] [[Dataset](https://github.com/stream-bench/stream-bench)] [[Project](https://stream-bench.github.io/stream-bench/)] ![](https://img.shields.io/badge/-9.7K_instances-lightgrey) ![](https://img.shields.io/badge/-streaming_learning-orange) ![](https://img.shields.io/badge/-conflict_resolution-yellowgreen) ![](https://img.shields.io/badge/-online_feedback-green)
    - Metrics: Execution accuracy, Pass@1, API-call accuracy, diagnostic accuracy, exact match.
 
 2. **LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners**  
-   Junhao Zheng, Xidi Cai, Qiuke Li, et al. *arXiv 2025.* [[Paper](https://arxiv.org/abs/2505.11942)] [[Dataset](https://github.com/caixd-220529/LifelongAgentBench)] [[Project](https://caixd-220529.github.io/LifelongAgentBench/)] ![](https://img.shields.io/badge/-1.4K_tasks-lightgrey) ![](https://img.shields.io/badge/-database-purple) ![](https://img.shields.io/badge/-operating_system-purple) ![](https://img.shields.io/badge/-knowledge_graph-purple) ![](https://img.shields.io/badge/-skill_transfer-green) ![](https://img.shields.io/badge/-forgetting_drop-orange)
+   Junhao Zheng, Xidi Cai, Qiuke Li, et al. *arXiv 2025.* [[Paper](https://arxiv.org/abs/2505.11942)] [[Dataset](https://github.com/caixd-220529/LifelongAgentBench)] [[Project](https://caixd-220529.github.io/longterm-agent-bench/)] ![](https://img.shields.io/badge/-1.4K_tasks-lightgrey) ![](https://img.shields.io/badge/-database-purple) ![](https://img.shields.io/badge/-operating_system-purple) ![](https://img.shields.io/badge/-knowledge_graph-purple) ![](https://img.shields.io/badge/-skill_transfer-green) ![](https://img.shields.io/badge/-forgetting_drop-orange)
    - Metrics: Task Success Rate, transfer success, retention, forgetting drop across database, operating-system, and knowledge-graph tasks.
 
 3. **MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks**  
@@ -223,6 +226,7 @@ Benchmarks reporting operational cost, time, step ratio, token usage, or memory-
    - Metrics: Runtime, retrieval overhead, memory fragmentation, context-length stress cost.
 
 [⬆️top](#table-of-contents)
+
 
 
 ## Surveys on Agent Memory
