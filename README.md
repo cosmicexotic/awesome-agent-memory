@@ -67,6 +67,9 @@ Systems that abstract memory into graph, tree, or entity-relation structures wit
 1. **Cognee: Optimizing the Interface Between Knowledge Graphs and LLMs for Complex Reasoning**
    Vasilije Markovic, Lazar Obradovic, Laszlo Hajdu, Jovan Pavlovic. *arXiv 2025*. [[Paper](https://arxiv.org/abs/2505.24478)] [[Github](https://github.com/topoteretes/cognee)]
 
+1. **Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents**
+   Miao Su, Yucan Guo, Zhongni Hou, Long Bai, Zixuan Li, Yufei Zhang, Guojun Yin, Wei Lin, Xiaolong Jin, Jiafeng Guo, Xueqi Cheng. *Findings of ACL 2026*. [[Paper](https://aclanthology.org/2026.findings-acl.1496/)]   
+
 1. **MemTree: From Isolated Conversations to Hierarchical Schemas: Dynamic Tree Memory Representation for LLMs**
    Alireza Rezazadeh, Zichao Li, Wei Wei, Yujia Bao. *ICLR 2025*. [[Paper](https://arxiv.org/abs/2410.14052)]
 
